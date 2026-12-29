@@ -15,7 +15,7 @@ import java.util.Arrays;
  * Code should be self-explanatory, only exception being the sorting which needed to be in descending order.
  */
 
-public class Day01 {
+public final class Day01 {
     private final static int THREE = 3;
     private final int[] occurrences;
     private final int[] gizmos;

@@ -3,7 +3,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.stream.Stream;
 
-import problem.Day01;
+import problem.*;
 
 public class Main {
 
@@ -30,6 +30,7 @@ public class Main {
     private static String run(int day, Stream<String> in) {
         return switch (day) {
             case 1 -> Day01.run(in);
+            case 2 -> Day02.run(in);
             default -> "No match for %d".formatted(day);
         };
     }
