@@ -31,6 +31,7 @@ public class Main {
         return switch (day) {
             case 1 -> Day01.run(in);
             case 2 -> Day02.run(in);
+            case 3 -> Day03.run(in);
             default -> "No match for %d".formatted(day);
         };
     }
